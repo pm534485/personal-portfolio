@@ -3,96 +3,104 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Monica Pazhanivel - Full-Stack Web Developer & MCA Student at Thiagarajar College of Engineering.">
-  <title>Monica Pazhanivel | Full-Stack Developer</title>
+  <meta name="description" content="Monica Pazhanivel - Full Stack Developer & MCA Student at Thiagarajar College of Engineering.">
+  <title>Monica Pazhanivel - Full Stack Developer | Portfolio</title>
+  
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&family=Syne:wght@700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@1,400;1,600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- Header & Navigation -->
+  <!-- Floating Nav Header -->
   <header class="header">
-    <nav class="nav container">
+    <div class="container header-inner">
       <a href="#about" class="logo">
-        <span class="logo-text">MONICA</span>
-        <span class="logo-accent">.DEV</span>
+        <span class="logo-name">monica<span class="logo-dot">.</span></span>
       </a>
 
-      <ul class="nav-list">
-        <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
-        <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
-        <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
-        <li class="nav-item"><a href="#education" class="nav-link">Education</a></li>
-        <li class="nav-item"><a href="#contact" class="nav-link nav-btn">Contact Me</a></li>
-      </ul>
-    </nav>
+      <nav class="nav">
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+        </ul>
+        <a href="#contact" class="btn-contact-nav">
+          <span>Contact</span>
+        </a>
+      </nav>
+    </div>
   </header>
 
-  <!-- Main Content -->
   <main>
-    <!-- Hero / About Section -->
+    <!-- Hero Section -->
     <section id="about" class="hero-section">
       <div class="container hero-container">
         
-        <div class="hero-content">
-          <div class="status-badge">
-            <span class="pulse-dot"></span>
+        <div class="hero-text-wrap">
+          <div class="status-pill">
+            <span class="status-indicator"></span>
             Available for Software & Web Development Roles
           </div>
 
-          <h1 class="hero-title">
-            Hi, I'm <span class="highlight-text">Monica Pazhanivel</span>
+          <h1 class="hero-headline">
+            Hey, I'm <span class="gradient-text">Monica Pazhanivel</span>
           </h1>
-          <p class="hero-subtitle">
-            Full-Stack Developer & MCA Student at Thiagarajar College of Engineering
+
+          <p class="hero-role">
+            Full Stack Developer &amp; <span class="role-italic">MCA Student</span> at Thiagarajar College of Engineering
           </p>
 
-          <p class="hero-bio">
-            I build responsive, reliable, and user-centric web applications using modern web technologies. Experienced in developing institutional platforms like the <strong>TCE Course Design Portal</strong> (used across 15+ engineering departments), collaborative peer networks, and machine learning pipelines.
+          <p class="hero-intro">
+            I craft clean, high-performance web applications and systems. Passionate about building production-grade institutional portals, seamless peer-to-peer web applications, and data-driven deep learning models.
           </p>
 
-          <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary">View Featured Projects &rarr;</a>
-            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-gradient">
+              <span>View Projects</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+            </a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
           </div>
 
-          <!-- Quick Stats Row -->
-          <div class="hero-stats">
-            <div class="stat-card">
-              <span class="stat-val">9.84</span>
-              <span class="stat-lbl">MCA CGPA (TCE)</span>
-            </div>
-            <div class="stat-card">
-              <span class="stat-val">15+</span>
-              <span class="stat-lbl">Depts Using Syllabi Portal</span>
-            </div>
-            <div class="stat-card">
-              <span class="stat-val">9.06</span>
-              <span class="stat-lbl">B.Sc. CS CGPA</span>
-            </div>
+          <!-- Social Quick Links -->
+          <div class="hero-socials">
+            <a href="https://github.com/pm534485" target="_blank" rel="noopener noreferrer" class="social-icon-link" title="GitHub">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <a href="https://linkedin.com/in/monica-pazhanivel" target="_blank" rel="noopener noreferrer" class="social-icon-link" title="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+            </a>
+            <a href="mailto:monicapazhanivel00@gmail.com" class="social-icon-link" title="Email">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </a>
           </div>
         </div>
 
-        <!-- Hero Side Profile Box -->
-        <div class="hero-avatar-box">
-          <div class="avatar-card">
-            <div class="avatar-circle">
-              <span class="avatar-initials">MP</span>
+        <!-- Hero Stats Card (Clean Dark Card) -->
+        <div class="hero-card-wrap">
+          <div class="glass-card profile-stat-card">
+            <div class="stat-badge-top">ACADEMIC EXCELLENCE</div>
+            <div class="stat-big-number">9.84 <span class="stat-unit">CGPA</span></div>
+            <div class="stat-detail-text">
+              Master of Computer Applications (MCA)<br>
+              <strong>Thiagarajar College of Engineering</strong>, Madurai
             </div>
-            <h3 class="avatar-name">Monica Pazhanivel</h3>
-            <p class="avatar-role">MCA Student · Thiagarajar College of Engineering</p>
-            <div class="avatar-tags">
-              <span>React</span>
-              <span>TypeScript</span>
-              <span>Node.js</span>
-              <span>Python</span>
-              <span>MongoDB</span>
+
+            <div class="card-mini-divider"></div>
+
+            <div class="mini-metrics-row">
+              <div class="mini-metric">
+                <span class="m-val">15+</span>
+                <span class="m-lbl">Depts On Syllabi Portal</span>
+              </div>
+              <div class="mini-metric">
+                <span class="m-val">9.06</span>
+                <span class="m-lbl">B.Sc. CS CGPA</span>
+              </div>
             </div>
-            <a href="https://github.com/pm534485" target="_blank" rel="noopener noreferrer" class="avatar-gh-link">
-              github.com/pm534485 ↗
-            </a>
           </div>
         </div>
 
@@ -100,51 +108,58 @@
     </section>
 
     <!-- Skills Section -->
-    <section id="skills" class="skills-section">
+    <section id="skills" class="section">
       <div class="container">
-        <div class="section-header text-center">
-          <span class="section-tag">CAPABILITIES</span>
-          <h2 class="section-title">Technical Skills & Toolkit</h2>
-          <p class="section-desc">Languages, libraries, frameworks, and databases I work with</p>
+        <div class="section-title-wrap">
+          <h2 class="section-heading">Skills &amp; Technologies</h2>
+          <p class="section-subtext">The toolkit I use to turn ideas into production-ready software.</p>
         </div>
 
-        <div class="skills-grid">
-          <!-- Web Development -->
-          <div class="skill-category-card">
-            <h3 class="category-title">Web Development</h3>
-            <div class="tags-wrap">
-              <span class="skill-pill">HTML5 (Semantic)</span>
-              <span class="skill-pill">CSS3 & Flexbox</span>
-              <span class="skill-pill">React.js</span>
-              <span class="skill-pill">TypeScript</span>
-              <span class="skill-pill">Node.js</span>
-              <span class="skill-pill">Express.js</span>
-              <span class="skill-pill">Tailwind CSS</span>
+        <div class="skills-deck">
+          <div class="skill-category">
+            <h3 class="skill-cat-title">Frontend &amp; Web</h3>
+            <div class="badges-row">
+              <span class="tech-tag">HTML5</span>
+              <span class="tech-tag">CSS3</span>
+              <span class="tech-tag">Flexbox / Grid</span>
+              <span class="tech-tag">React.js</span>
+              <span class="tech-tag">Tailwind CSS</span>
+              <span class="tech-tag">Responsive Design</span>
             </div>
           </div>
 
-          <!-- Languages & Databases -->
-          <div class="skill-category-card">
-            <h3 class="category-title">Languages & Databases</h3>
-            <div class="tags-wrap">
-              <span class="skill-pill">Java</span>
-              <span class="skill-pill">Python</span>
-              <span class="skill-pill">SQL</span>
-              <span class="skill-pill">MongoDB</span>
-              <span class="skill-pill">JWT Auth & RBAC</span>
+          <div class="skill-category">
+            <h3 class="skill-cat-title">Backend &amp; Languages</h3>
+            <div class="badges-row">
+              <span class="tech-tag">TypeScript</span>
+              <span class="tech-tag">JavaScript (ES6+)</span>
+              <span class="tech-tag">Node.js</span>
+              <span class="tech-tag">Express.js</span>
+              <span class="tech-tag">Python</span>
+              <span class="tech-tag">Java</span>
+              <span class="tech-tag">JWT Auth &amp; RBAC</span>
             </div>
           </div>
 
-          <!-- Data Science & Tools -->
-          <div class="skill-category-card">
-            <h3 class="category-title">Data Science & Tools</h3>
-            <div class="tags-wrap">
-              <span class="skill-pill">TensorFlow</span>
-              <span class="skill-pill">Scikit-Learn</span>
-              <span class="skill-pill">Pandas & NumPy</span>
-              <span class="skill-pill">Git & GitHub</span>
-              <span class="skill-pill">Vercel & Render</span>
-              <span class="skill-pill">Tableau Public</span>
+          <div class="skill-category">
+            <h3 class="skill-cat-title">Databases &amp; Cloud</h3>
+            <div class="badges-row">
+              <span class="tech-tag">MongoDB</span>
+              <span class="tech-tag">SQL</span>
+              <span class="tech-tag">Git &amp; GitHub</span>
+              <span class="tech-tag">Vercel</span>
+              <span class="tech-tag">Render</span>
+            </div>
+          </div>
+
+          <div class="skill-category">
+            <h3 class="skill-cat-title">Data Science &amp; ML</h3>
+            <div class="badges-row">
+              <span class="tech-tag">TensorFlow</span>
+              <span class="tech-tag">Scikit-Learn</span>
+              <span class="tech-tag">Pandas</span>
+              <span class="tech-tag">NumPy</span>
+              <span class="tech-tag">Tableau Public</span>
             </div>
           </div>
         </div>
@@ -152,91 +167,118 @@
     </section>
 
     <!-- Projects Section -->
-    <section id="projects" class="projects-section">
+    <section id="projects" class="section">
       <div class="container">
-        <div class="section-header text-center">
-          <span class="section-tag">PORTFOLIO</span>
-          <h2 class="section-title">Featured Projects</h2>
-          <p class="section-desc">Real-world full-stack web applications and machine learning implementations</p>
+        <div class="section-title-wrap">
+          <h2 class="section-heading">Featured Projects</h2>
+          <p class="section-subtext">Selected real-world full-stack platforms and machine learning systems.</p>
         </div>
 
-        <div class="projects-list">
+        <div class="projects-grid">
           
           <!-- Project 1: TCE Portal -->
-          <article class="project-item">
-            <div class="project-info">
-              <div class="project-badge">Production · Institutional Portal</div>
-              <h3 class="project-name">TCE Course Design Portal</h3>
-              <p class="project-summary">
-                A full-stack web application developed for Thiagarajar College of Engineering. Used by faculty across 15+ engineering departments to author, review, and approve syllabi.
-              </p>
-              <ul class="project-bullets">
-                <li>Built a shared TypeScript validation package with 17 compliance checks (Bloom's taxonomy verbs, credit rules, CO weightage).</li>
-                <li>Implemented role-based access control (Admin, HOD, BoS Coordinator, Faculty) with an approval locking workflow.</li>
-                <li>Created server-side Word (.docx) and PDF generators producing official Board of Studies formats.</li>
-              </ul>
-              <div class="project-tech">
-                <span>React</span>
-                <span>TypeScript</span>
-                <span>Node.js</span>
-                <span>Express</span>
-                <span>MongoDB</span>
-                <span>Vercel</span>
-              </div>
-              <div class="project-links">
-                <a href="https://tce-bos.vercel.app" target="_blank" rel="noopener noreferrer" class="link-btn primary-link">Visit Live Portal &rarr;</a>
-              </div>
+          <article class="project-card">
+            <div class="project-card-header">
+              <span class="project-flag">Production Web Portal</span>
+              <a href="https://tce-bos.vercel.app" target="_blank" rel="noopener noreferrer" class="ext-link" title="Visit Live Portal">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+
+            <h3 class="project-title">TCE Course Design Portal</h3>
+            <p class="project-desc">
+              Developed a full-stack institutional web portal used by faculty across 15+ engineering departments at Thiagarajar College of Engineering to create, review, and approve course syllabi.
+            </p>
+
+            <ul class="project-highlights">
+              <li>Shared TypeScript validation package with 17 compliance checks (Bloom’s taxonomy, credit rules, CO weightage).</li>
+              <li>Role-based access control (Admin, HOD, BoS Coordinator, Faculty) with automated syllabus locking.</li>
+              <li>Server-side Word (.docx) and PDF generators producing official Board of Studies formats.</li>
+            </ul>
+
+            <div class="project-tech-stack">
+              <span>React</span>
+              <span>TypeScript</span>
+              <span>Node.js</span>
+              <span>Express</span>
+              <span>MongoDB</span>
+              <span>Vercel</span>
+            </div>
+
+            <div class="project-cta-footer">
+              <a href="https://tce-bos.vercel.app" target="_blank" rel="noopener noreferrer" class="link-inline">
+                Live Portal (tce-bos.vercel.app) &rarr;
+              </a>
             </div>
           </article>
 
           <!-- Project 2: SkillSwap -->
-          <article class="project-item">
-            <div class="project-info">
-              <div class="project-badge">Web Platform · Collaboration</div>
-              <h3 class="project-name">SkillSwap — Peer-to-Peer Skill Exchange</h3>
-              <p class="project-summary">
-                A community-driven platform enabling learners and developers to connect and trade technical and creative skills collaboratively without monetary barriers.
-              </p>
-              <ul class="project-bullets">
-                <li>Allows users to list skills they offer (e.g. Web Development) and skills they want to learn (e.g. Data Science).</li>
-                <li>Provides responsive interface with intuitive profile management and peer session requests.</li>
-                <li>Modular codebase built with clean structure and responsive layouts.</li>
-              </ul>
-              <div class="project-tech">
-                <span>HTML5</span>
-                <span>CSS3</span>
-                <span>JavaScript</span>
-                <span>Git & GitHub</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/pm534485/SKILLSWAP" target="_blank" rel="noopener noreferrer" class="link-btn primary-link">GitHub Repository &rarr;</a>
-              </div>
+          <article class="project-card">
+            <div class="project-card-header">
+              <span class="project-flag">Collaboration Platform</span>
+              <a href="https://github.com/pm534485/SKILLSWAP" target="_blank" rel="noopener noreferrer" class="ext-link" title="View Source Code">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+
+            <h3 class="project-title">SkillSwap — Peer-to-Peer Skill Exchange</h3>
+            <p class="project-desc">
+              A community-driven platform enabling users to list skills they offer, browse skills they wish to learn, connect with peers, and schedule collaborative knowledge-sharing sessions without monetary barriers.
+            </p>
+
+            <ul class="project-highlights">
+              <li>Peer matching system pairing complementary learner-teacher profiles.</li>
+              <li>Responsive user interface with intuitive swap requests and profiles.</li>
+              <li>Built with clean modular architecture and responsive layouts.</li>
+            </ul>
+
+            <div class="project-tech-stack">
+              <span>JavaScript</span>
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Responsive UI</span>
+              <span>Git</span>
+            </div>
+
+            <div class="project-cta-footer">
+              <a href="https://github.com/pm534485/SKILLSWAP" target="_blank" rel="noopener noreferrer" class="link-inline">
+                GitHub Repository &rarr;
+              </a>
             </div>
           </article>
 
           <!-- Project 3: Intrusion Detection -->
-          <article class="project-item">
-            <div class="project-info">
-              <div class="project-badge">Machine Learning · Cybersecurity</div>
-              <h3 class="project-name">Network Intrusion Detection System (CNN-LSTM)</h3>
-              <p class="project-summary">
-                A deep learning security pipeline designed to classify multi-class cyberattacks from network traffic using the UNSW-NB15 benchmark dataset.
-              </p>
-              <ul class="project-bullets">
-                <li>Preprocessed network traffic with Pandas, handling categorical encoding with ColumnTransformer and StandardScaler.</li>
-                <li>Built a hybrid architecture combining Conv1D layers for spatial feature extraction with LSTM layers for temporal sequences.</li>
-                <li>Evaluated model performance using Accuracy, Precision, and Recall metrics.</li>
-              </ul>
-              <div class="project-tech">
-                <span>Python</span>
-                <span>TensorFlow</span>
-                <span>Scikit-Learn</span>
-                <span>Pandas</span>
-                <span>NumPy</span>
-              </div>
-              <div class="project-links">
-                <a href="https://github.com/pm534485" target="_blank" rel="noopener noreferrer" class="link-btn primary-link">View on GitHub &rarr;</a>
-              </div>
+          <article class="project-card">
+            <div class="project-card-header">
+              <span class="project-flag">Deep Learning &amp; Cybersecurity</span>
+              <a href="https://github.com/pm534485" target="_blank" rel="noopener noreferrer" class="ext-link" title="View on GitHub">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+              </a>
+            </div>
+
+            <h3 class="project-title">Network Intrusion Detection System (CNN-LSTM)</h3>
+            <p class="project-desc">
+              A hybrid deep learning security pipeline designed to classify multi-class cyber attacks from high-dimensional network traffic using the UNSW-NB15 benchmark dataset.
+            </p>
+
+            <ul class="project-highlights">
+              <li>Preprocessed network traffic with Pandas, handling missing values and categorical transformations.</li>
+              <li>Integrated Conv1D spatial feature extractors with temporal LSTM sequence layers.</li>
+              <li>Evaluated model performance using Accuracy, Precision, and Recall metrics.</li>
+            </ul>
+
+            <div class="project-tech-stack">
+              <span>Python</span>
+              <span>TensorFlow</span>
+              <span>Scikit-Learn</span>
+              <span>Pandas</span>
+              <span>NumPy</span>
+            </div>
+
+            <div class="project-cta-footer">
+              <a href="https://github.com/pm534485" target="_blank" rel="noopener noreferrer" class="link-inline">
+                View on GitHub &rarr;
+              </a>
             </div>
           </article>
 
@@ -245,101 +287,90 @@
     </section>
 
     <!-- Education Section -->
-    <section id="education" class="education-section">
+    <section id="education" class="section">
       <div class="container">
-        <div class="section-header text-center">
-          <span class="section-tag">BACKGROUND</span>
-          <h2 class="section-title">Education & Achievements</h2>
-          <p class="section-desc">Academic excellence and technical symposium recognitions</p>
+        <div class="section-title-wrap">
+          <h2 class="section-heading">Education &amp; Background</h2>
+          <p class="section-subtext">Academic foundation and student leadership.</p>
         </div>
 
-        <div class="education-grid">
-          <div class="edu-card">
-            <span class="edu-period">2025 – 2027</span>
-            <h3 class="edu-title">Master of Computer Applications (MCA)</h3>
-            <p class="edu-inst">Thiagarajar College of Engineering, Madurai</p>
-            <p class="edu-mark">CGPA: <strong>9.84</strong></p>
+        <div class="education-timeline">
+          <div class="timeline-card">
+            <span class="timeline-badge">2025 – 2027</span>
+            <h3 class="timeline-degree">Master of Computer Applications (MCA)</h3>
+            <p class="timeline-college">Thiagarajar College of Engineering, Madurai</p>
+            <p class="timeline-grade">CGPA: <strong>9.84</strong></p>
           </div>
 
-          <div class="edu-card">
-            <span class="edu-period">2022 – 2025</span>
-            <h3 class="edu-title">B.Sc. Computer Science</h3>
-            <p class="edu-inst">Sri Saradha College for Women, Perambalur</p>
-            <p class="edu-mark">CGPA: <strong>9.06</strong> · Department Student Representative</p>
+          <div class="timeline-card">
+            <span class="timeline-badge">2022 – 2025</span>
+            <h3 class="timeline-degree">B.Sc. Computer Science</h3>
+            <p class="timeline-college">Sri Saradha College for Women, Perambalur</p>
+            <p class="timeline-grade">CGPA: <strong>9.06</strong> · Department Student Representative</p>
           </div>
 
-          <div class="edu-card">
-            <span class="edu-period">Honors</span>
-            <h3 class="edu-title">Paper Presentation Awards</h3>
-            <p class="edu-inst">Inter-Collegiate Technical Symposia</p>
-            <p class="edu-desc">• IIIrd Place: <em>Predictive Modeling for Stock Market Prediction</em><br>• Domain Winners at GYAN MITRA '26: <em>The Smart Glove</em></p>
+          <div class="timeline-card">
+            <span class="timeline-badge">Technical Honors</span>
+            <h3 class="timeline-degree">Paper Presentation Recognitions</h3>
+            <p class="timeline-college">Inter-Collegiate Technical Symposia</p>
+            <p class="timeline-grade">• IIIrd Place: <em>Predictive Modeling for Stock Market Prediction</em><br>• Domain Winners at GYAN MITRA '26: <em>The Smart Glove</em></p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- Contact Section -->
-    <section id="contact" class="contact-section">
+    <section id="contact" class="section">
       <div class="container">
-        <div class="contact-box">
-          <div class="contact-details">
-            <span class="section-tag">LET'S CONNECT</span>
-            <h2 class="contact-title">Get In Touch</h2>
-            <p class="contact-desc">
-              Have an opportunity, want to collaborate on a project, or have questions about my work? Feel free to reach out!
+        <div class="contact-card-main">
+          
+          <div class="contact-header-text">
+            <h2 class="contact-title">Let's build something together.</h2>
+            <p class="contact-sub">
+              Feel free to reach out if you're looking for a developer, have a question, or just want to connect.
             </p>
-
-            <div class="contact-links-list">
-              <div class="c-item">
-                <span class="c-icon">📍</span>
-                <div>
-                  <strong>Location</strong>
-                  <p>Tamil Nadu, India (Open to Remote)</p>
-                </div>
-              </div>
-
-              <div class="c-item">
-                <span class="c-icon">📧</span>
-                <div>
-                  <strong>Email</strong>
-                  <p><a href="mailto:monicapazhanivel00@gmail.com">monicapazhanivel00@gmail.com</a></p>
-                </div>
-              </div>
-
-              <div class="c-item">
-                <span class="c-icon">💼</span>
-                <div>
-                  <strong>LinkedIn</strong>
-                  <p><a href="https://linkedin.com/in/monica-pazhanivel" target="_blank" rel="noopener noreferrer">linkedin.com/in/monica-pazhanivel</a></p>
-                </div>
-              </div>
-
-              <div class="c-item">
-                <span class="c-icon">🐙</span>
-                <div>
-                  <strong>GitHub</strong>
-                  <p><a href="https://github.com/pm534485" target="_blank" rel="noopener noreferrer">github.com/pm534485</a></p>
-                </div>
-              </div>
-            </div>
           </div>
 
-          <!-- Direct Email Form -->
-          <form class="contact-form" action="mailto:monicapazhanivel00@gmail.com" method="post" enctype="text/plain">
-            <div class="form-field">
-              <label for="name">Your Name</label>
-              <input type="text" id="name" name="name" placeholder="John Doe" required>
+          <div class="contact-grid">
+            <div class="contact-direct-links">
+              <div class="direct-item">
+                <span class="direct-label">Email</span>
+                <a href="mailto:monicapazhanivel00@gmail.com" class="direct-val">monicapazhanivel00@gmail.com</a>
+              </div>
+              <div class="direct-item">
+                <span class="direct-label">LinkedIn</span>
+                <a href="https://linkedin.com/in/monica-pazhanivel" target="_blank" rel="noopener noreferrer" class="direct-val">linkedin.com/in/monica-pazhanivel ↗</a>
+              </div>
+              <div class="direct-item">
+                <span class="direct-label">GitHub</span>
+                <a href="https://github.com/pm534485" target="_blank" rel="noopener noreferrer" class="direct-val">github.com/pm534485 ↗</a>
+              </div>
+              <div class="direct-item">
+                <span class="direct-label">Location</span>
+                <span class="direct-val">Tamil Nadu, India (Available for Remote)</span>
+              </div>
             </div>
-            <div class="form-field">
-              <label for="email">Your Email</label>
-              <input type="email" id="email" name="email" placeholder="john@example.com" required>
-            </div>
-            <div class="form-field">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" rows="4" placeholder="Hi Monica, I'd like to discuss an opportunity..." required></textarea>
-            </div>
-            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
-          </form>
+
+            <!-- Clean Direct Form -->
+            <form class="clean-form" action="mailto:monicapazhanivel00@gmail.com" method="post" enctype="text/plain">
+              <div class="form-row">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="John Doe" required>
+              </div>
+              <div class="form-row">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email" placeholder="john@example.com" required>
+              </div>
+              <div class="form-row">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Hello Monica, I'd like to get in touch about..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-gradient btn-full">
+                <span>Send Message</span>
+              </button>
+            </form>
+          </div>
+
         </div>
       </div>
     </section>
@@ -347,17 +378,16 @@
 
   <!-- Footer -->
   <footer class="footer">
-    <div class="container footer-inner">
+    <div class="container footer-content">
       <p class="footer-copy">
-        &copy; 2026 Monica Pazhanivel. Built with <strong>Semantic HTML5</strong> and <strong>CSS3</strong> for the SkillMe Internship.
+        Designed &amp; Built with <strong>Semantic HTML5</strong> and <strong>CSS3</strong> by Monica Pazhanivel.
       </p>
-      <div class="footer-nav">
+      <div class="footer-links">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
         <a href="#projects">Projects</a>
         <a href="#education">Education</a>
-        <a href="#contact">Contact</a>
-        <a href="#about" class="to-top">↑ Top</a>
+        <a href="#about" class="top-btn">Back to top ↑</a>
       </div>
     </div>
   </footer>
