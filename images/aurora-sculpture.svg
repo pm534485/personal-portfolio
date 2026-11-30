@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="100%" height="100%">
+  <defs>
+    <linearGradient id="deepOcean" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0c2326" />
+      <stop offset="60%" stop-color="#143438" />
+      <stop offset="100%" stop-color="#071719" />
+    </linearGradient>
+    <linearGradient id="sculpturePorcelain" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="45%" stop-color="#f5efe6" />
+      <stop offset="80%" stop-color="#dfd6c8" />
+      <stop offset="100%" stop-color="#a89d8e" />
+    </linearGradient>
+    <linearGradient id="rubyCore" x1="0%" y1="0%" x2="100%" y2="80%">
+      <stop offset="0%" stop-color="#991b1b" />
+      <stop offset="40%" stop-color="#dc2626" />
+      <stop offset="70%" stop-color="#7f1d1d" />
+      <stop offset="100%" stop-color="#450a0a" />
+    </linearGradient>
+    <radialGradient id="liquidSphere" cx="40%" cy="40%" r="60%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9" />
+      <stop offset="35%" stop-color="#80ded9" stop-opacity="0.5" />
+      <stop offset="70%" stop-color="#991b1b" stop-opacity="0.4" />
+      <stop offset="100%" stop-color="#0c2326" stop-opacity="0.8" />
+    </radialGradient>
+    <filter id="rockShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="15" stdDeviation="18" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <!-- Deep Teal / Ocean Canvas -->
+  <rect width="1200" height="500" fill="url(#deepOcean)" />
+
+  <!-- Ambient light glow -->
+  <circle cx="600" cy="220" r="280" fill="#2dd4bf" opacity="0.08" filter="blur(40px)" />
+  <circle cx="560" cy="190" r="180" fill="#dc2626" opacity="0.12" filter="blur(50px)" />
+
+  <!-- Dark Obsidian Volcanic Rocks Base -->
+  <path d="M 120 460 Q 200 370 290 390 Q 370 340 460 380 Q 560 310 650 370 Q 740 330 830 385 Q 920 330 1020 400 L 1150 490 L 80 490 Z" fill="#080e10" filter="url(#rockShadow)"/>
+  <path d="M 240 430 L 290 375 L 340 440 L 400 365 L 470 430 L 580 345 L 680 430 L 780 355 L 870 435 L 960 385 L 1020 460 Z" fill="#111c1e" opacity="0.8"/>
+  <path d="M 330 410 L 370 380 L 420 420 L 520 360 L 560 410 L 630 370 L 720 420 L 760 380 L 840 430 Z" fill="#1b2a2d" opacity="0.5"/>
+
+  <!-- Water Surface Reflections & Mist -->
+  <rect x="0" y="440" width="1200" height="60" fill="#071719" opacity="0.85"/>
+  <line x1="180" y1="455" x2="420" y2="455" stroke="#2dd4bf" stroke-width="1.5" stroke-opacity="0.3" stroke-dasharray="25 15"/>
+  <line x1="480" y1="465" x2="780" y2="465" stroke="#f43f5e" stroke-width="1.5" stroke-opacity="0.35" stroke-dasharray="35 20"/>
+  <line x1="300" y1="480" x2="900" y2="480" stroke="#f5efe6" stroke-width="1" stroke-opacity="0.2" stroke-dasharray="50 30"/>
+
+  <!-- Main Avant-Garde Ribbon Sculpture -->
+  <!-- 1. Ruby / Crimson Core Inside Cavity -->
+  <path d="M 460 260 C 420 180, 520 120, 640 160 C 720 190, 770 250, 720 290 C 660 330, 500 320, 460 260 Z" fill="url(#rubyCore)" />
+  <path d="M 500 240 C 470 190, 560 150, 630 180 C 690 205, 710 250, 670 280 C 620 305, 530 280, 500 240 Z" fill="#080e10" opacity="0.6"/>
+
+  <!-- 2. Sculptural Porcelain Loop Outer (Flowing architectural ribbon) -->
+  <path d="M 320 260 C 340 130, 460 110, 560 145 C 690 190, 810 130, 870 240 C 920 330, 790 350, 700 325 C 590 295, 470 360, 370 330 C 320 310, 305 285, 320 260 Z" fill="url(#sculpturePorcelain)" filter="url(#rockShadow)" />
+  
+  <!-- 3. Inner Carved Reveal (Fluid negative space with Ruby interior) -->
+  <path d="M 420 250 C 440 180, 540 165, 620 200 C 720 240, 760 190, 810 245 C 840 280, 760 310, 680 290 C 580 265, 490 315, 420 280 C 400 270, 410 260, 420 250 Z" fill="url(#rubyCore)" />
+  
+  <!-- 4. Gloss specular highlights on the porcelain curve -->
+  <path d="M 345 230 C 375 145, 470 125, 555 155" fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity="0.75"/>
+  <path d="M 720 170 C 785 150, 840 190, 860 235" fill="none" stroke="#ffffff" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+  <path d="M 390 325 C 470 345, 580 295, 685 315" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.4"/>
+
+  <!-- Chrome / Liquid Mercury Levitation Orb -->
+  <circle cx="750" cy="140" r="32" fill="url(#liquidSphere)" filter="url(#rockShadow)" />
+  <ellipse cx="740" cy="130" rx="9" ry="6" fill="#ffffff" opacity="0.85" />
+  <circle cx="750" cy="140" r="32" fill="none" stroke="#ffffff" stroke-width="1.5" stroke-opacity="0.5" />
+</svg>

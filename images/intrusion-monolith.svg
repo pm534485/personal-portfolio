@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="cyberBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#05090b" />
+      <stop offset="100%" stop-color="#140609" />
+    </linearGradient>
+    <linearGradient id="laserRed" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444" />
+      <stop offset="100%" stop-color="#7f1d1d" />
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="360" fill="url(#cyberBg)" />
+
+  <!-- Monolithic Server Chamber Block -->
+  <g transform="translate(180, 50)">
+    <!-- Base structure -->
+    <rect width="240" height="250" rx="8" fill="#0a1012" stroke="#223336" stroke-width="2"/>
+    
+    <!-- Red glowing vertical fissure / server chamber door -->
+    <rect x="90" y="30" width="60" height="220" fill="#000000"/>
+    <rect x="105" y="40" width="30" height="210" fill="url(#laserRed)"/>
+    <rect x="117" y="40" width="6" height="210" fill="#fecaca" opacity="0.8"/>
+
+    <!-- Deep red chamber ambiance glow -->
+    <circle cx="120" cy="150" r="100" fill="#dc2626" opacity="0.18" filter="blur(20px)"/>
+
+    <text x="120" y="295" fill="#f5efe6" font-family="'Space Grotesk', monospace" font-size="10" letter-spacing="3" text-anchor="middle">CNN-LSTM PIPELINE</text>
+  </g>
+
+  <!-- Cyber data nodes -->
+  <circle cx="80" cy="180" r="4" fill="#80ded9"/>
+  <line x1="80" y1="180" x2="180" y2="180" stroke="#2a3f42" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <circle cx="520" cy="180" r="4" fill="#ef4444"/>
+  <line x1="420" y1="180" x2="520" y2="180" stroke="#2a3f42" stroke-width="1.5" stroke-dasharray="4 4"/>
+  
+  <text x="80" y="210" fill="#7d9b9f" font-family="'Space Grotesk', monospace" font-size="10">UNSW-NB15</text>
+  <text x="520" y="210" fill="#f87171" font-family="'Space Grotesk', monospace" font-size="10" text-anchor="end">ATTACK CLASSIFIER</text>
+</svg>
