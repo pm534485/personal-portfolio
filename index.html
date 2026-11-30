@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal Portfolio of a Full-Stack Web Developer showcasing projects, technical skills, and contact details.">
+  <title>John Doe | Full-Stack Web Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header & Navigation -->
+  <header class="header">
+    <nav class="nav container">
+      <a href="#about" class="logo">
+        <span class="logo-mark">&lt;/&gt;</span>
+        <span class="logo-text">DevStudio</span>
+      </a>
+      <ul class="nav-list">
+        <li class="nav-item"><a href="#about" class="nav-link">About</a></li>
+        <li class="nav-item"><a href="#skills" class="nav-link">Skills</a></li>
+        <li class="nav-item"><a href="#projects" class="nav-link">Projects</a></li>
+        <li class="nav-item"><a href="#contact" class="nav-link btn-nav">Contact Me</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- About Section (Hero / Introduction) -->
+    <section id="about" class="section about-section">
+      <div class="container about-container">
+        <div class="about-content">
+          <div class="badge">Available for Work & Internships</div>
+          <h1 class="about-title">Hi, I'm <span class="highlight">Alex Rivera</span> 👋</h1>
+          <p class="about-subtitle">Aspiring Full-Stack Web Developer & Tech Enthusiast</p>
+          <p class="about-bio">
+            I craft clean, responsive, and user-friendly digital experiences using modern web technologies.
+            Passionate about writing clean semantic code, solving real-world problems, and constantly learning new web architectures. Welcome to my personal dev space!
+          </p>
+          <div class="about-actions">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+          </div>
+          <div class="quick-stats">
+            <div class="stat-item">
+              <span class="stat-number">3+</span>
+              <span class="stat-label">Featured Projects</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">100%</span>
+              <span class="stat-label">Semantic HTML & CSS</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">1st</span>
+              <span class="stat-label">SkillMe Milestone</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-image-wrapper">
+          <div class="avatar-glow"></div>
+          <img src="images/profile.svg" alt="Profile portrait of Alex Rivera, Full-Stack Web Developer" class="about-avatar" width="340" height="340">
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Highlight Strip -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <h2 class="section-title text-center">Core Toolkit</h2>
+        <p class="section-desc text-center">Foundational technologies and practices I work with</p>
+        <div class="skills-grid">
+          <div class="skill-tag">HTML5 Semantic Elements</div>
+          <div class="skill-tag">CSS3 Flexbox & Box Model</div>
+          <div class="skill-tag">CSS Variables (Custom Props)</div>
+          <div class="skill-tag">Responsive Mobile-First Design</div>
+          <div class="skill-tag">Git & Version Control</div>
+          <div class="skill-tag">Web Accessibility (a11y)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2 class="section-title">Featured Projects</h2>
+          <p class="section-desc">Selected projects highlighting clean UI, structured layouts, and modern CSS</p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project Card 1 -->
+          <article class="project-card">
+            <div class="card-image-box">
+              <img src="images/project1.svg" alt="Preview of Modern Interactive Portfolio website" class="project-img" width="400" height="240">
+              <span class="project-tag">HTML5 · CSS3</span>
+            </div>
+            <div class="card-content">
+              <h3 class="card-title">Modern DevStudio Portfolio</h3>
+              <p class="card-desc">
+                A responsive single-page portfolio crafted with semantic HTML5, CSS Flexbox, and CSS variables for a modern tech developer look.
+              </p>
+              <div class="card-links">
+                <a href="#about" class="card-link">Live Preview &rarr;</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="card-link secondary-link">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 2 -->
+          <article class="project-card">
+            <div class="card-image-box">
+              <img src="images/project2.svg" alt="Preview of SaaS Product Landing Page layout" class="project-img" width="400" height="240">
+              <span class="project-tag">UI/UX · Flexbox</span>
+            </div>
+            <div class="card-content">
+              <h3 class="card-title">CloudFlow Product Landing</h3>
+              <p class="card-desc">
+                High-converting product landing page featuring multi-tier pricing cards, testimonial carousels, and responsive hero layouts.
+              </p>
+              <div class="card-links">
+                <a href="#" class="card-link">Live Preview &rarr;</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="card-link secondary-link">Source Code</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project Card 3 -->
+          <article class="project-card">
+            <div class="card-image-box">
+              <img src="images/project3.svg" alt="Preview of TaskTrack Productivity Dashboard UI" class="project-img" width="400" height="240">
+              <span class="project-tag">CSS Grid · Components</span>
+            </div>
+            <div class="card-content">
+              <h3 class="card-title">TaskTrack Analytics Dashboard</h3>
+              <p class="card-desc">
+                Clean and modular analytics dashboard interface with real-time stats cards, activity feeds, and dark-themed components.
+              </p>
+              <div class="card-links">
+                <a href="#" class="card-link">Live Preview &rarr;</a>
+                <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="card-link secondary-link">Source Code</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-header text-center">
+            <h2 class="section-title">Let's Connect & Collaborate</h2>
+            <p class="section-desc">
+              Have a project in mind, seeking an intern, or just want to say hi? Feel free to reach out anytime!
+            </p>
+          </div>
+
+          <div class="contact-body">
+            <div class="contact-info">
+              <div class="info-item">
+                <span class="info-icon">📍</span>
+                <div>
+                  <h4>Location</h4>
+                  <p>Open for Remote & Hybrid Worldwide</p>
+                </div>
+              </div>
+              <div class="info-item">
+                <span class="info-icon">📧</span>
+                <div>
+                  <h4>Email</h4>
+                  <p><a href="mailto:alex.rivera.dev@example.com">alex.rivera.dev@example.com</a></p>
+                </div>
+              </div>
+              <div class="info-item">
+                <span class="info-icon">💼</span>
+                <div>
+                  <h4>LinkedIn</h4>
+                  <p><a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">linkedin.com/in/alex-rivera-dev</a></p>
+                </div>
+              </div>
+              <div class="info-item">
+                <span class="info-icon">🐙</span>
+                <div>
+                  <h4>GitHub</h4>
+                  <p><a href="https://github.com" target="_blank" rel="noopener noreferrer">github.com/alexrivera-dev</a></p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Simple Interactive Contact Form Mockup -->
+            <form class="contact-form" action="#" method="get" onsubmit="event.preventDefault(); alert('Thank you for reaching out! This form mockup shows clean structure and accessible form fields.');">
+              <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Jane Doe" required>
+              </div>
+              <div class="form-group">
+                <label for="email">Your Email</label>
+                <input type="email" id="email" name="email" placeholder="jane@example.com" required>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Hi Alex, I'd like to discuss a project..." required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p class="footer-copy">
+        &copy; 2026 Alex Rivera. Built with <strong>Semantic HTML5</strong> and <strong>Modern CSS</strong> for the SkillMe Internship.
+      </p>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <a href="#" class="back-to-top" title="Back to top">↑ Top</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

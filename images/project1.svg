@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="100%" height="100%">
+  <defs>
+    <linearGradient id="p1Bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+    <linearGradient id="codeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6366f1" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+  </defs>
+  
+  <rect width="600" height="360" fill="url(#p1Bg)" rx="12" />
+  
+  <!-- Browser window chrome -->
+  <rect x="25" y="25" width="550" height="310" rx="8" fill="#1e293b" stroke="#334155" stroke-width="1.5"/>
+  <circle cx="50" cy="45" r="5" fill="#ef4444" />
+  <circle cx="68" cy="45" r="5" fill="#eab308" />
+  <circle cx="86" cy="45" r="5" fill="#22c55e" />
+  <rect x="110" y="38" width="220" height="15" rx="4" fill="#0f172a" opacity="0.6"/>
+
+  <!-- Page content mockup inside browser -->
+  <!-- Top nav -->
+  <rect x="50" y="70" width="500" height="24" rx="4" fill="#0f172a" />
+  <rect x="65" y="77" width="50" height="10" rx="2" fill="url(#codeGrad)" />
+  <rect x="420" y="78" width="30" height="8" rx="2" fill="#94a3b8" />
+  <rect x="460" y="78" width="30" height="8" rx="2" fill="#94a3b8" />
+  <rect x="500" y="75" width="40" height="14" rx="3" fill="#6366f1" />
+
+  <!-- Hero block -->
+  <rect x="50" y="110" width="280" height="18" rx="4" fill="#ffffff" />
+  <rect x="50" y="135" width="320" height="10" rx="3" fill="#64748b" />
+  <rect x="50" y="152" width="260" height="10" rx="3" fill="#475569" />
+  <rect x="50" y="175" width="90" height="26" rx="6" fill="#4f46e5" />
+  <rect x="150" y="175" width="90" height="26" rx="6" fill="none" stroke="#64748b" stroke-width="1.5"/>
+
+  <!-- Avatar card illustration -->
+  <circle cx="440" cy="155" r="50" fill="#312e81" stroke="#6366f1" stroke-width="3"/>
+  <circle cx="440" cy="140" r="18" fill="#818cf8"/>
+  <path d="M 405 185 C 405 165, 475 165, 475 185 Z" fill="#818cf8"/>
+
+  <!-- Cards row mockup -->
+  <rect x="50" y="225" width="150" height="85" rx="6" fill="#0f172a" stroke="#334155"/>
+  <rect x="60" y="235" width="130" height="35" rx="4" fill="#1e293b"/>
+  <rect x="60" y="280" width="70" height="8" rx="2" fill="#e2e8f0"/>
+  <rect x="60" y="293" width="110" height="6" rx="2" fill="#64748b"/>
+
+  <rect x="225" y="225" width="150" height="85" rx="6" fill="#0f172a" stroke="#334155"/>
+  <rect x="235" y="235" width="130" height="35" rx="4" fill="#1e293b"/>
+  <rect x="235" y="280" width="70" height="8" rx="2" fill="#e2e8f0"/>
+  <rect x="235" y="293" width="110" height="6" rx="2" fill="#64748b"/>
+
+  <rect x="400" y="225" width="150" height="85" rx="6" fill="#0f172a" stroke="#334155"/>
+  <rect x="410" y="235" width="130" height="35" rx="4" fill="#1e293b"/>
+  <rect x="410" y="280" width="70" height="8" rx="2" fill="#e2e8f0"/>
+  <rect x="410" y="293" width="110" height="6" rx="2" fill="#64748b"/>
+</svg>
