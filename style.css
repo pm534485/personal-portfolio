@@ -336,39 +336,52 @@ ul {
 }
 
 /* ==========================================================================
-   Skills Strip
+   Skills Strip & Categories
    ========================================================================== */
 .skills-section {
   background-color: var(--color-bg-surface);
   border-top: 1px solid var(--color-border);
   border-bottom: 1px solid var(--color-border);
-  padding: 50px 0;
+  padding: 60px 0;
 }
 
-.skills-section .section-title {
-  font-size: 1.75rem;
-  margin-bottom: 8px;
+.skills-categories {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  max-width: 900px;
+  margin: 0 auto;
 }
 
-.skills-section .section-desc {
-  margin-bottom: 28px;
-  font-size: 0.95rem;
+.skills-category-group {
+  background-color: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 24px;
+}
+
+.category-heading {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-secondary);
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
 }
 
 .skills-grid {
   display: flex;
   flex-wrap: wrap;
-  justify-content: center;
-  gap: 14px;
+  gap: 12px;
 }
 
 .skill-tag {
-  background-color: var(--color-bg-card);
+  background-color: var(--color-bg-surface);
   color: var(--color-text-main);
   border: 1px solid var(--color-border);
-  padding: 9px 18px;
+  padding: 8px 16px;
   border-radius: 9999px;
-  font-size: 0.9rem;
+  font-size: 0.88rem;
   font-weight: 600;
   transition: all var(--transition-fast);
 }
@@ -378,6 +391,91 @@ ul {
   color: #ffffff;
   background-color: rgba(79, 70, 229, 0.2);
   transform: translateY(-2px);
+}
+
+.tech-stack-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.tech-stack-pills span {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--color-secondary);
+  background-color: rgba(6, 182, 212, 0.1);
+  border: 1px solid rgba(6, 182, 212, 0.25);
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+/* ==========================================================================
+   Education & Leadership Section
+   ========================================================================== */
+.education-section {
+  background-color: var(--color-bg-main);
+}
+
+.education-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  justify-content: center;
+}
+
+.edu-card {
+  flex: 1 1 300px;
+  max-width: 360px;
+  background-color: var(--color-bg-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 28px;
+  transition: transform var(--transition-normal), border-color var(--transition-normal);
+}
+
+.edu-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--color-primary);
+}
+
+.edu-year {
+  display: inline-block;
+  background: var(--color-badge-bg);
+  color: var(--color-badge-text);
+  font-size: 0.8rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  margin-bottom: 14px;
+}
+
+.edu-degree {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--color-text-main);
+  margin-bottom: 6px;
+}
+
+.edu-institute {
+  font-size: 0.95rem;
+  color: var(--color-secondary);
+  margin-bottom: 12px;
+}
+
+.edu-score {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+}
+
+.edu-score strong {
+  color: #10b981;
+}
+
+.edu-desc {
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
 }
 
 /* ==========================================================================

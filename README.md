@@ -1,67 +1,73 @@
-# Modern Interactive Portfolio & DevStudio 🚀
+# Monica Pazhanivel - Personal Developer Portfolio 🚀
 > **SkillMe Remote Web Development Internship — Week 1 Milestone**
-
-A responsive, single-page developer portfolio built from scratch focusing on semantic HTML5 structure, clean CSS3 styling, CSS custom properties (variables), and Flexbox layouts.
-
----
-
-## 🌟 Features & Highlights
-
-- **Semantic HTML5 Architecture**: Fully structured using `<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, and `<footer>` elements without unnecessary container divs.
-- **Modern Flexbox Layouts**:
-  - Sticky glassmorphic navigation header with smooth section jumping.
-  - Responsive Hero / About layout with profile card and stats.
-  - Multi-card project showcase with uniform alignment and responsiveness.
-- **CSS Variables Design System**: All design tokens (palette, typography, shadows, borders, transitions) are configured in `:root` for consistency.
-- **Stretch Goal Completed**: Interactive card hover effects featuring smooth elevation (`transform: translateY(-6px)` and glowing drop shadows).
-- **Smooth Navigation**: Native smooth scrolling enabled with `html { scroll-behavior: smooth; }` and offset scroll padding for sticky navigation.
-- **Accessibility & SEO**: Meaningful `alt` attributes on all images, semantic headings (`h1` through `h4`), and responsive viewport settings.
+>
+> 🌐 **Live Syllabi Portal Project**: [tce-bos.vercel.app](https://tce-bos.vercel.app)  
+> 💻 **GitHub**: [github.com/pm534485](https://github.com/pm534485) | [SkillSwap Repo](https://github.com/pm534485/SKILLSWAP)  
+> 💼 **LinkedIn**: [linkedin.com/in/monica-pazhanivel](https://linkedin.com/in/monica-pazhanivel)
 
 ---
 
-## 📂 Project Structure
+## 🌟 About The Portfolio
+
+A high-performance, responsive single-page portfolio built with **Semantic HTML5** and **Modern CSS3** (Flexbox, CSS Variables, and responsive breakpoints). Created as part of the SkillMe Web Development Internship to showcase real-world full-stack development, academic achievements at **Thiagarajar College of Engineering (MCA - 9.84 CGPA)**, and deep learning engineering.
+
+---
+
+## 🛠️ Featured Real-World Projects
+
+1. **TCE Course Design Portal (`tce-bos.vercel.app`)**
+   - **Stack**: React, TypeScript, Node.js, Express, MongoDB, Vercel, Render.
+   - **Highlights**: Production portal used by faculty across 15+ engineering departments at TCE. Features a shared 17-check TypeScript validation engine (Bloom's taxonomy, credit rules), JWT role-based workflow, and automated Board of Studies Word (.docx) & PDF generators.
+
+2. **SkillSwap Platform (`github.com/pm534485/SKILLSWAP`)**
+   - **Stack**: HTML5, CSS3, JavaScript, Responsive UI.
+   - **Highlights**: Peer-to-peer knowledge sharing application where developers and learners exchange technical skills without monetary barriers.
+
+3. **Network Intrusion Detection System (CNN-LSTM)**
+   - **Stack**: Python, TensorFlow, Pandas, Scikit-Learn.
+   - **Highlights**: Hybrid deep learning classification pipeline on the UNSW-NB15 dataset using Conv1D for feature extraction and LSTM for sequence learning.
+
+---
+
+## 🎨 Design System & CSS Variables
+
+| CSS Token | Value | Purpose |
+| :--- | :--- | :--- |
+| `--color-primary` | `#4f46e5` | Primary brand accent (Indigo) |
+| `--color-secondary`| `#06b6d4` | Highlight accent (Cyan) |
+| `--color-bg-main`  | `#0b0f19` | Modern dark background |
+| `--color-bg-surface`| `#111827`| Surface / section contrast |
+| `--color-bg-card`  | `#1f2937` | Card background |
+| `--font-main`      | `Plus Jakarta Sans` | Modern typography |
+
+---
+
+## 📁 Repository Structure
 
 ```text
 Month 01 Internship/
-├── index.html        # Main HTML5 semantic structure
-├── style.css         # CSS variables, Flexbox layouts & responsive design
+├── index.html        # Semantic HTML5 (header, nav, main, section, footer)
+├── style.css         # Flexbox layouts, CSS custom props, smooth scroll, hover lift
 ├── images/
-│   ├── profile.svg   # Custom developer avatar with tech badges
-│   ├── project1.svg  # DevStudio Portfolio preview graphic
-│   ├── project2.svg  # SaaS Landing Page preview graphic
-│   └── project3.svg  # Analytics Dashboard preview graphic
-└── README.md         # Documentation & submission details
+│   ├── profile.svg   # Vector avatar graphic
+│   ├── project1.svg  # TCE Course Design Portal graphic
+│   ├── project2.svg  # SkillSwap Platform graphic
+│   └── project3.svg  # CNN-LSTM Network Intrusion Detection graphic
+└── README.md         # Documentation & internship submission guide
 ```
-
----
-
-## 🎨 Color Palette & CSS Variables
-
-| Variable | Value | Usage |
-| :--- | :--- | :--- |
-| `--color-primary` | `#4f46e5` | Primary brand accent (Indigo) |
-| `--color-secondary`| `#06b6d4` | Cyan highlight accents |
-| `--color-bg-main`  | `#0b0f19` | Modern dark background |
-| `--color-bg-surface`| `#111827`| Surface & section contrast |
-| `--color-bg-card`  | `#1f2937` | Elevated card container |
-| `--color-text-main`| `#f9fafb` | Primary text |
-| `--color-text-muted`| `#9ca3af`| Subtitles & descriptions |
 
 ---
 
 ## 🚀 How to Run Locally
 
-1. Clone or download this repository.
-2. Open `index.html` in any modern web browser (Google Chrome, Firefox, Edge, Safari).
-3. Alternatively, launch with VS Code Live Server or run:
-   ```bash
-   # In terminal
-   start index.html
-   ```
+Open `index.html` in any browser or run:
+```powershell
+start index.html
+```
 
 ---
 
-## 👨‍💻 Author
-
-- **Intern**: Alex Rivera (SkillMe Web Development Intern)
-- **Track**: Full-Stack Web Development
+## 👩‍💻 Author
+**Monica Pazhanivel**  
+Master of Computer Applications (MCA) — Thiagarajar College of Engineering, Madurai  
+Email: [monicapazhanivel00@gmail.com](mailto:monicapazhanivel00@gmail.com)
